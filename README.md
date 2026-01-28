@@ -7,4 +7,4 @@
 
 
 
-![My Skills](https://skillicons.dev/icons?i=js,java,spring,nodejs,postgres,postman,mysql,mongodb,docker)
+![My Skills](https://skillicons.dev/icons?i=js,java,spring,postgres,postman,mysql,mongodb,docker)
